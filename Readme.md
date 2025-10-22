@@ -7,11 +7,12 @@ It demonstrates how to containerize and serve a basic web page using Docker.
 
 ## 🧩 Project Structure
 
+```
 simple-web-app/
 ├── index.html
 ├── styles.css
 └── Dockerfile
-
+```
 ---
 
 ## ⚙️ Run Locally
